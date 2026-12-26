@@ -1,0 +1,4 @@
+# compiled host tests
+tests/fmc/test_fmc_slots
+tests/host_rgb/test_protocol
+tests/lighting/test_lighting_state
